@@ -1,5 +1,5 @@
 ### INTRODUCTION
- 📹  [Studeaming](https://github.com/codestates/studeaming/wiki) 
+ :video_camera:  [Studeaming](https://github.com/codestates/studeaming/wiki) 
 <br />  
  🛠 [Tech Stack](https://github.com/codestates/studeaming/wiki/Stack-Architecture)
 
