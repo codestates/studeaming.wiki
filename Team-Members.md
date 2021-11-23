@@ -5,10 +5,10 @@
 <details>
 <summary>안민수</summary>  
 
-#### Role & Position
+**Role & Position**     
 `Team member` `Back-end`
 
-#### Stack
+**Stack**
 
 <details> 
 <summary><b>Works</b></summary>
@@ -24,10 +24,10 @@
 <details>
 <summary>나수민</summary> 
 
-#### Role & Position
+**Role & Position**   
 `Team member` `Back-end`
 
-#### Stack
+**Stack**
 
 <details> 
 <summary><b>Works</b></summary>
@@ -45,7 +45,7 @@
 <details>
 <summary>황교식</summary>
 
-#### Role & Position
+**Role & Position**   
 `Team member` `Front-end`
 
 #### Stack
@@ -64,10 +64,10 @@
 <details>
 <summary>문예인</summary>
 
-#### Role & Position
+**Role & Position**   
 `Team leader` `Front-end`
 
-#### Stack
+**Stack**
 
 <details> 
 <summary><b>Works</b></summary>
