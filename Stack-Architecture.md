@@ -1,1 +1,1 @@
-stack architecutre here.
+stack architecture here.
