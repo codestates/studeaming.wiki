@@ -22,7 +22,7 @@
 <img src="https://user-images.githubusercontent.com/85829962/143063608-065d4ab8-cb10-4cf0-b47f-5bd524f8fb3e.png" width="400px" alt="daily_modal"></img>
 
 ### Log sidebar
-<img src="https://user-images.githubusercontent.com/85829962/143063634-62a0b581-6a8e-4a47-8586-4d2d88706b71.png" width="400px" alt="log_sidebar"></img>
+<img src="https://user-images.githubusercontent.com/85829962/143063634-62a0b581-6a8e-4a47-8586-4d2d88706b71.png" width="300px" alt="log_sidebar"></img>
 
 ### User profile
 <img src="https://user-images.githubusercontent.com/85829962/143063674-cf53233a-f583-403a-bdf3-4a4c75e40f81.png" width="400px" alt="log_sidebar"></img>
