@@ -3,14 +3,12 @@
 <br />  
  🛠 &nbsp; &nbsp;[Tech Stack](https://github.com/codestates/studeaming/wiki/Stack-Architecture)
 
----
 
 ### TEAM
  🤗 &nbsp; &nbsp;[Team Members](https://github.com/codestates/studeaming/wiki/Team-Members) 
 <br />   
  🤙 &nbsp; &nbsp;[Team Rules](https://github.com/codestates/studeaming/wiki/Team-Rules)  
 
----
 
 ### ABOUT PROJECT
 🔥 &nbsp; &nbsp;[Requirements](https://github.com/codestates/studeaming/wiki/Project-Requirements)   
