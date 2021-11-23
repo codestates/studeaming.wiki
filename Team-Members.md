@@ -1,0 +1,77 @@
+# TEAM Semicolon
+
+### BACK-END
+
+<details>
+<summary>안민수</summary>  
+
+#### Role & Position
+`Team member` `Back-end`
+
+#### Stack
+
+<details> 
+<summary><b>Works</b></summary>
+<br />
+
+
+</details>
+
+---
+ 
+</details>
+
+<details>
+<summary>나수민</summary> 
+
+#### Role & Position
+`Team member` `Back-end`
+
+#### Stack
+
+<details> 
+<summary><b>Works</b></summary>
+<br />
+
+
+</details>
+
+---
+
+</details>
+
+### :art: FRONT-END
+
+<details>
+<summary>황교식</summary>
+
+#### Role & Position
+`Team member` `Front-end`
+
+#### Stack
+
+<details> 
+<summary><b>Works</b></summary>
+<br />
+
+
+</details> 
+
+---
+
+</details>
+
+<details>
+<summary>문예인</summary>
+
+#### Role & Position
+`Team leader` `Front-end`
+
+#### Stack
+
+<details> 
+<summary><b>Works</b></summary>
+<br />
+
+</details>
+</details>
