@@ -11,7 +11,7 @@
 - [ ] 무한 스크롤
 - [ ] 반응형 웹
 
-## 3. Mypage page
+## 3. Mypage
 - [ ] 반응형 웹
 
 ### Side bar
