@@ -2,8 +2,6 @@
 
 > 누구나 쉽게 'Study with me', 공부 스트리밍 플랫폼 studeaming
 
----
-
 :camera: Studeaming에서는...
 ---
 - 유저가 공부하는 모습을 실시간으로 송출할수있습니다.
