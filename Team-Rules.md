@@ -71,6 +71,8 @@
 ### 🖱 Lint 규칙
 * Prettier standard 설정에 따름 : 문장끝 세미콜론, doublequote 사용, tab size 2 등
 * const 사용 지향
+* operators ( = + - * / ) 앞뒤로, commas 뒤로 공백 한 칸씩
+* promise 객체를 다룰 땐 async, await 사용 지향 / try, catch문 사용
 
 <br /> 
 
