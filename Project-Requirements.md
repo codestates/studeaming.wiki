@@ -49,6 +49,7 @@
 ### Signin
 - [ ] 자체 로그인 기능
 - [ ] OAuth : 카카오, 구글
+- [ ] *로그아웃 시 토글 모두 Off시켜 기록 중지
 
 ### EditPassword
 - [ ] 유효성 검사
@@ -72,7 +73,7 @@
 
 ### Daily
 - [ ] 코멘트 수정 및 삭제
-- [ ] 공부 로그 수정 (색상 변경)
+- [ ] 공부 로그 hover시 공부 종류 및 시간 나타내기
 
 ### UserProfile
 - [ ] 즐겨찾기 추가 기능
@@ -101,9 +102,17 @@
 ## 3. Auth & User
 - [ ] OAuth : 네이버
 
+## 4. Components
+### Daily
+- [ ] 로그 수정 기능
+
 ## 4. Deploy
 - [ ] Docker를 이용한 개발환경 구축
 
 <br />
 
 # Nightmare 
+## 1. Auth
+- [ ] 관리자 권한 추가
+  - 신고 접수 및 회원 관리하는 관리자 로그인 추가
+  - Mypage 대신 Manage 페이지
