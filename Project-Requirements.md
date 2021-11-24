@@ -35,10 +35,11 @@
 - [ ] 실시간 채팅 기능 : 이모티콘으로 정해진 문구만 전송 가능
 - [ ] 다른 회원 닉네임 클릭시 UserProfile 모달 띄우기
 
-### Studeamer page
+### Streamer page & Setting page
 - [ ] 스터디밍 아이콘 클릭시 StudeamerSetting 모달 띄우기
 - [ ] 제목, 썸네일, 사운드 모두 선택 시 스터디머 송출 화면으로 이동
 - [ ] 스터디밍 종료, 사운드 변경 버튼
+
 
 ## 5. Auth & User
 ### Signup
