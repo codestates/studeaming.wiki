@@ -41,16 +41,16 @@
 - [ ] 스터디밍 종료, 사운드 변경 버튼
 
 ## 5. Auth & User
-### Signup page
+### Signup
 - [ ] 유효성 검사
 - [ ] 프로필 사진 업로드 기능
 - [ ] 이메일 인증
 
-### Signin page
+### Signin
 - [ ] 자체 로그인 기능
 - [ ] OAuth : 카카오, 구글
 
-### EditPassword page
+### EditPassword
 - [ ] 유효성 검사
 - [ ] OAuth 로그인시 변경 불가
 
