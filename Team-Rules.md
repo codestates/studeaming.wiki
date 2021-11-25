@@ -45,10 +45,15 @@
 * `fix` 버그 수정에 대한 커밋
 * `build` 빌드 관련 파일 수정에 대한 커밋
 * `chore` 그 외 자잘한 수정에 대한 커밋
+* `design` css 및 UI 변경 커밋
 * `ci` CI관련 설정 수정에 대한 커밋
 * `docs` 문서 수정에 대한 커밋
 * `style` 코드 스타일 혹은 포맷 등에 관한 커밋
 * `refactor`  코드 리팩토링에 대한 커밋
+* `comment` 주석 추가 및 변경 커밋
+* `rename` 파일 또는 폴더명 수정하거나 위치 변경 커밋
+* `remove` 파일 삭제 작업 커밋
+* `!BREAKING CHANGE` 커다란 API 변경 커밋 (ex API의 arguments, return 값의 변경, DB 테이블 변경, 급하게 치명적인 버그를 고쳐야 하는 경우)
 
 </details>
 
@@ -60,7 +65,7 @@
 * `Make A B` 기존 동작의 변경
 * `Add A (to B) (for C)` 코드 또는 파일 추가
 * `Implement A` 특정 기능의 완성
-* `Remove A (from B)` 코드 또는 파일 삭제
+* `Remove A (from B)` 코드 삭제
 * `Move A to B` 코드 이동
 * `Correct A (in B)` 문법 오류 또는 타입, 이름 변경 
 
