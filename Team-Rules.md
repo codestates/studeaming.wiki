@@ -36,7 +36,7 @@
 
 ### ⌨️ 커밋 메세지
 * 대문자로 시작하며 명령문으로 작성한다.
-* `종류: 커밋메세지 (#관련_태스크_번호)`로 통일한다. e.g. `feat: Implement signup page(#12)`
+* `종류: 커밋메세지`로 통일한다. e.g. `feat: Implement signup page`
 
 <details>
 <summary> 커밋 종류 </summary>
