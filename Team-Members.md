@@ -67,7 +67,6 @@
 
 **1. Landing**
   - DrawSVG Welcome Intro
-  - LandingSection3, 4 스크롤 애니메이션
 
 **2. Home**
   - Slide 구현 
