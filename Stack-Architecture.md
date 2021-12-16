@@ -1,2 +1,2 @@
 
-<img src="https://user-images.githubusercontent.com/85681803/143242593-35fe7bc2-13c4-48c3-b54d-3444150ae03d.png" width="800px" alt="stack architecture"></img>
+<img src="https://user-images.githubusercontent.com/85681803/146299253-2eea1c52-596b-4a15-8877-f9c5f28a2429.png"></img>
