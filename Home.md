@@ -13,4 +13,4 @@
 
 <br />
 
-<img height="300" alt="streaming" src="https://user-images.githubusercontent.com/85829962/146299269-865cdd03-8924-4564-96fe-d3bc3da72e09.png"> <img height="300" alt="mypage" src="https://user-images.githubusercontent.com/85829962/146299140-528d916e-a4b5-4f78-8781-e515ef9ea317.png">
+<img height="250" alt="streaming" src="https://user-images.githubusercontent.com/85829962/146299269-865cdd03-8924-4564-96fe-d3bc3da72e09.png"> <img height="250" alt="mypage" src="https://user-images.githubusercontent.com/85829962/146310340-29861ea5-1e57-4f07-a96b-77b6c1d0e474.png">
