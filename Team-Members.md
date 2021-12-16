@@ -72,7 +72,7 @@
 </details>
 
 
-### BACK-END
+### :gear: BACK-END
 
 <details>
 <summary>안민수</summary>  
