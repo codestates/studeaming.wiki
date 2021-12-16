@@ -8,7 +8,7 @@
 **Role & Position**     
 `Team member` `Back-end`
 
-**Stack**
+**Stack**<br>
 `Socket.io` `WebRTC` `Node.js` `Express` `AWS`
 
 <details> 
