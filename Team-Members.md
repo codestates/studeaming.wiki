@@ -4,6 +4,7 @@
 
 <details>
 <summary>안민수</summary>  
+<br />
 
 **Role & Position**     
 `Team member` `Back-end`
@@ -24,6 +25,7 @@
 
 <details>
 <summary>나수민</summary> 
+<br />
 
 **Role & Position**   
 `Team member` `Back-end`
@@ -45,6 +47,7 @@
 
 <details>
 <summary>황교식</summary>
+<br />
 
 **Role & Position**   
 `Team member` `Front-end`
@@ -64,11 +67,12 @@
 
 <details>
 <summary>문예인</summary>
+<br />
 
 **Role & Position**   
 `Team leader` `Front-end`
 
-**Stack**
+**Stack**  
 `react` `redux` `styled-component` `day.js` `greensock` `axios`
 <details> 
 <summary><b>Works</b></summary>
