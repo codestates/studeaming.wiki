@@ -67,6 +67,7 @@
 
 **1. Landing**
   - DrawSVG Welcome Intro
+  - Background Wiggle animation
 
 **2. Home**
   - Slide 구현 
