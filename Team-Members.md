@@ -34,12 +34,12 @@
 **4. Landing**
   - 스크롤 애니메이션 구현
 
-**5. Etc**
-   - Footer
-   - Global styling
+**5. Etc** 
+  - Footer
+  - Global Styling
 
-**6. 공동작업**
-   - Prototype 구현 
+**6. 공동 작업**
+  - Prototype 구현
   - 페이지 디자인 및 CSS 검토
    - 클라이언트 배포 자동화
 
@@ -78,10 +78,10 @@
 <summary>안민수</summary>  
 <br />
 
-**Role & Position**     
+#### Role & Position
 `Team member` `Back-end`
 
-**Stack**
+#### Stack
 `Node.js` `Express` `socket.io` `socket.io-client` `WebRTC` `AWS`
 
 <details> 
