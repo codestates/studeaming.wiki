@@ -59,13 +59,14 @@
 `Team member` `Front-end`
 
 #### Stack
-`JavaScript` `React` `Redux` `axios` `styled-components` `redux-persist` `gsap`
+`JavaScript` `React` `Redux` `axios` `styled-components` `redux-persist` `greensock`
 
 <details> 
 <summary><b>Works</b></summary>
 <br />
 
 **1. Landing**
+  - DrawSVG Welcome Intro
   - LandingSection3, 4 스크롤 애니메이션
 
 **2. Home**
