@@ -10,7 +10,7 @@
 `Team leader` `Front-end`
 
 **Stack**  
-`Javascript` `react` `redux` `styled-component` `day.js` `greensock` `axios`
+`Javascript` `react` `redux` `styled-component` `day.js` `greensock` `axios` `redux-persist`
 <details> 
 <summary><b>Works</b></summary>
 <br />
@@ -59,11 +59,44 @@
 `Team member` `Front-end`
 
 #### Stack
+`JavaScript` `React` `Redux` `axios` `styled-components` `redux-persist` `gsap`
 
 <details> 
 <summary><b>Works</b></summary>
 <br />
 
+**1. Landing**
+  - LandingSection3, 4 스크롤 애니메이션
+
+**2. Home**
+  - Slide 구현 
+    - 이미지 넘기기, 자동 넘기기
+  - 스트리밍 목록 grid 디자인
+  - 스트리밍 목록 검색, 필터 기능
+
+**3. SideLog**
+  - Toggle
+    - 토글 생성, 삭제 기능
+    - 토글 켤 때 로그 기록 시작하는 기능
+  - LogChart
+    - 토글 켠 시간만큼 로그 채워지는 기능
+  - UserInfoEdit
+    - 프로필 사진, 닉네임, about 변경
+
+**4. Viewer**
+  - audio 음소거 기능
+  - full screen 기능
+
+**5. Studeamer** 
+  - 방 제목 변경, 방송 종료 기능
+
+**6. Chat**
+  - 채팅 자동완성 및 보내기 기능
+
+**7. 공동 작업**
+  - 프로토타입 구현
+  - 클라이언트 배포
+  - 페이지 디자인
 
 </details> 
 
