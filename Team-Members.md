@@ -69,7 +69,7 @@
 `Team leader` `Front-end`
 
 **Stack**
-
+`react` `redux` `styled-component` `day.js` `greensock` `axios`
 <details> 
 <summary><b>Works</b></summary>
 <br />
