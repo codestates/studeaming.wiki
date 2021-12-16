@@ -9,6 +9,7 @@
 `Team member` `Back-end`
 
 **Stack**
+`Socket.io` `WebRTC` `Node.js` `Express` `AWS`
 
 <details> 
 <summary><b>Works</b></summary>
