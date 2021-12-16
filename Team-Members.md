@@ -155,6 +155,7 @@
 `Team member` `Back-end`
 
 **Stack**
+`Node.js` `Express` `nodemailer` `mySQL` `sequelize` `bcrypt` `socket.io` `multer` `AWS`
 
 <details> 
 <summary><b>Works</b></summary>
