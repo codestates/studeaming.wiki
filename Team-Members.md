@@ -10,7 +10,7 @@
 `Team leader` `Front-end`
 
 **Stack**  
-`Javascript` `react` `redux` `styled-component` `day.js` `greensock` `axios` `redux-persist`
+`Javascript` `react` `redux` `styled-component` `day.js` `greensock` `axios` `redux-persist` `AWS`
 <details> 
 <summary><b>Works</b></summary>
 <br />
@@ -37,6 +37,7 @@
 **5. Etc** 
   - Footer
   - Global Styling
+  - 로고 제작
 
 **6. 공동 작업**
   - Prototype 구현
