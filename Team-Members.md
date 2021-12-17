@@ -34,7 +34,8 @@
 **4. Landing**
   - 스크롤 애니메이션 구현
 
-**5. Etc** 
+**5. Components & Etc** 
+  - 팔로우 버튼 및 일반 재사용 버튼 구현
   - Footer
   - Global Styling
   - 로고 제작
