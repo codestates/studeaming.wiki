@@ -11,7 +11,7 @@
 
 
 ### ABOUT PROJECT
-🎥 &nbsp; &nbsp; [Final View](https://github.com/codestates/studeaming/wiki/Features)
+🎥 &nbsp; &nbsp; [Final View](https://github.com/codestates/studeaming/wiki/Features)  
 <br /> 
 🔥 &nbsp; &nbsp;[Requirements](https://github.com/codestates/studeaming/wiki/Project-Requirements)   
 <br /> 
