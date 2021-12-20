@@ -1,5 +1,11 @@
-<h3>🎥 기능 시연</h3>
+<h2>🎥 스터디밍 최종 결과물 기능 시연</h2>
 <br />
+
+> ✔️ 모바일 반응형 기능 시연 및 더 자세한 내용은 👉🏼<a href="https://www.notion.so/8-semicolon-studeaming-3f840aa811e34e8ca5034f3ae3f92abf#62c8f8aadf814209a06d079cbfbe97a9">여기서</a> 👈🏼 확인하실 수 있습니다!   
+✔️ 앞으로도 꾸준히 리팩토링 및 유지보수될 예정입니다 :)
+
+<br />
+
 <details>
 <summary>랜딩 페이지</summary>
 <div markdown="1">            
